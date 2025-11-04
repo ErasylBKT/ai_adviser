@@ -1,0 +1,2 @@
+TOKEN = '8459060463:AAE5gbiwTc-sEdZNuY7zp6-bz_hej4OTgn4'
+AI_TOKEN = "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"
